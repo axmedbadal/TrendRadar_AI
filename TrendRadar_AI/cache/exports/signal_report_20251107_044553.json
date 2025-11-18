@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "generated_at": "2025-11-07T04:45:53.327828",
+    "total_signals": 2,
+    "report_type": "signal_analysis"
+  },
+  "signals": [
+    {
+      "symbol": "BTCUSDT",
+      "signal_type": "BUY",
+      "timestamp": "2025-11-07T04:45:53.312698",
+      "trend_score": 0.8,
+      "confidence": 0.85,
+      "entry_price": 50000.0,
+      "target_price": 55000.0,
+      "stop_loss": 48000.0,
+      "risk_reward_ratio": 0.0,
+      "time_horizon": "1d",
+      "reasoning": "Strong bullish signal with high confidence",
+      "risk_level": "MEDIUM",
+      "position_size": "STANDARD",
+      "technical_confluence": null,
+      "sentiment_factors": null,
+      "market_conditions": "NORMAL",
+      "valid_until": null,
+      "signal_id": ""
+    },
+    {
+      "symbol": "ETHUSDT",
+      "signal_type": "SELL",
+      "timestamp": "2025-11-07T04:45:53.312704",
+      "trend_score": 0.2,
+      "confidence": 0.75,
+      "entry_price": 3000.0,
+      "target_price": 2800.0,
+      "stop_loss": 3100.0,
+      "risk_reward_ratio": 0.0,
+      "time_horizon": "1d",
+      "reasoning": "Bearish momentum detected",
+      "risk_level": "MEDIUM",
+      "position_size": "STANDARD",
+      "technical_confluence": null,
+      "sentiment_factors": null,
+      "market_conditions": "NORMAL",
+      "valid_until": null,
+      "signal_id": ""
+    }
+  ],
+  "summary": {
+    "signal_types": {
+      "BUY": 1,
+      "SELL": 1,
+      "HOLD": 0
+    },
+    "average_confidence": 0.8,
+    "symbols_tracked": [
+      "ETHUSDT",
+      "BTCUSDT"
+    ],
+    "date_range": {
+      "earliest": "2025-11-07T04:45:53.312698",
+      "latest": "2025-11-07T04:45:53.312704"
+    }
+  }
+}

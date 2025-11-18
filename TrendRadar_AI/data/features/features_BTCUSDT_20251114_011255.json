@@ -1,0 +1,60 @@
+{
+  "symbol": "BTCUSDT",
+  "timestamp": "2025-11-14T01:12:55.086166",
+  "technical": {
+    "rsi": 50.0,
+    "macd": 0.0,
+    "macd_signal": 0.0,
+    "macd_histogram": 0.0,
+    "ema_9": 0.0,
+    "ema_21": 0.0,
+    "ema_50": 0.0,
+    "ema_200": 0.0,
+    "sma_20": 0.0,
+    "bollinger_upper": 0.0,
+    "bollinger_middle": 0.0,
+    "bollinger_lower": 0.0,
+    "stochastic_k": 50.0,
+    "stochastic_d": 50.0,
+    "williams_r": -50.0,
+    "atr": 0.0,
+    "adx": 25.0
+  },
+  "price_action": {
+    "open": 50000.0,
+    "high": 51000.0,
+    "low": 49000.0,
+    "close": 50500.0,
+    "volume": 1000000.0,
+    "price_change": -251.93303268677118,
+    "price_change_pct": -0.4964008612726411,
+    "high_low_range": 2000.0,
+    "close_to_high_pct": 0.9803921568627451,
+    "close_to_low_pct": 3.061224489795918,
+    "volume_sma_ratio": 1.0213047294194921,
+    "price_momentum": 1668.678037619531,
+    "volatility_14": 0.49669617265866595
+  },
+  "sentiment": {
+    "overall_sentiment": 0.2,
+    "sentiment_confidence": 0.7,
+    "positive_ratio": 0.6,
+    "negative_ratio": 0.2,
+    "neutral_ratio": 0.2,
+    "keyword_density": 0.02,
+    "trending_score": 0.0,
+    "news_sentiment": 0.2,
+    "social_sentiment": 0.2,
+    "sentiment_momentum": 0.39999999999999997
+  },
+  "market": {
+    "market_dominance": 100.0,
+    "fear_greed_index": 1.0,
+    "total_volume": 1000000.0,
+    "active_symbols": 1,
+    "market_stress": 1.0,
+    "correlation_btc": 1.0,
+    "correlation_btc_24h": 1.0
+  },
+  "target": 1.0
+}
